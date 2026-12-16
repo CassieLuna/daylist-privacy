@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<title>待办日程（Daylist）隐私政策</title>
+<style>
+:root{--bg:#fcf9ff;--ink:#271e31;--dim:#63586e;--line:#e2dbe9;--link:#743677;--chip:#efdeff}
+@media(prefers-color-scheme:dark){:root{--bg:#18141d;--ink:#f6f0fb;--dim:#c7bdcf;--line:#40374b;--link:#f3bce9;--chip:#362443}}
+*{box-sizing:border-box}
+body{margin:0 auto;background:var(--bg);color:var(--ink);font:1rem/1.85 system-ui,"HarmonyOS Sans SC","Microsoft YaHei",sans-serif;max-width:69rem;padding:clamp(1.2rem,5vw,4rem);overflow-wrap:anywhere}
+header{padding:1rem 0 2rem;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:.7rem;font-size:.95rem;font-weight:650}
+svg{width:2.25rem;height:2.25rem}
+h1{font-size:clamp(1.55rem,4.1vw,2.6rem);line-height:1.3;margin:1.6rem 0 .65rem}
+small,nav{color:var(--dim);font-size:.92rem}
+main{display:grid;grid-template-columns:14rem minmax(0,1fr);column-gap:3rem}
+nav{margin-top:2rem;align-self:start;position:sticky;top:1.5rem}
+nav a{display:block;padding:.3rem 0;color:inherit;text-decoration:none}
+nav a:hover,nav a:focus{color:var(--link);text-decoration:underline}
+section{padding:2.25rem 0;border-bottom:1px solid var(--line);scroll-margin-top:1rem}
+section:target h2{color:var(--link)}
+h2{font-size:1.27rem;line-height:1.4;margin:0 0 1rem}
+p{margin:.8rem 0}p:last-child{margin-bottom:0}
+a{color:var(--link);text-underline-offset:.23em}
+a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+footer{padding:2rem 0}
+@media(max-width:48rem){main{display:block}nav{display:flex;position:static;flex-wrap:wrap;gap:.6rem .9rem;margin:1.3rem 0 0}nav a{font-size:.88rem;line-height:1.5;color:var(--link);padding:.12rem 0}header{padding-bottom:1.25rem}section{padding:1.65rem 0}}
+@media print{nav,footer{display:none}main{display:block}h2{break-after:avoid}body{background:white;color:black;padding:0}}
+</style>
+</head>
+<body>
+<header id="top">
+<div class="brand"><svg aria-hidden="true" viewBox="0 0 144 144"><rect width="144" height="144" rx="32" fill="#28212f"/><path d="M37 75l23 23 48-53" fill="none" stroke="#f2b2e1" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/></svg>Daylist</div>
+<h1>待办日程（Daylist）隐私政策</h1>
+<small>更新及生效日期为 2026 年 12 月 16 日</small>
+</header>
+<main>
+<nav aria-label="目录"><a href="#about">谁在运营待办日程</a>
+<a href="#microsoft">微软账号与待办同步</a>
+<a href="#device">手机上保存的内容</a>
+<a href="#reminders">通知和日历</a>
+<a href="#ai">可选的 AI 草稿</a>
+<a href="#preferences">联网、代理与字体</a>
+<a href="#rights">你的权利和联系方式</a>
+<a href="#updates">未成年人和政策变更</a></nav>
+<article><section id="about"><h2>谁在运营待办日程</h2>
+<p>待办日程由 CassieLuna 运营，帮助你在鸿蒙设备上管理 Microsoft To Do 清单。联系邮箱为 <a href="mailto:Lib8848@outlook.com">Lib8848@outlook.com</a>。</p>
+<p>本应用没有独立的 Daylist 注册账号。手机直接连接微软和你选用的服务，待办内容不经过开发者自建的中转服务器。我们没有在应用中集成广告或用户行为统计服务。</p>
+</section>
+<section id="microsoft"><h2>微软账号与待办同步</h2>
+<p>登录时，系统浏览器打开微软授权页面。你在微软页面输入密码，应用接收授权结果。为了显示登录身份、同步待办并保持登录，应用申请读取基本资料、读写待办和持续访问的权限。不登录无法同步或编辑微软待办。</p>
+<p>登录后，应用通过 Microsoft Graph 读取显示名、邮箱或登录名、头像、清单与任务标识、清单名称、标题、备注、起止日期、时间、完成状态及创建和修改时间。打开或返回应用、切换清单和刷新时会检查更新。新建、修改、完成或恢复待办时，相应内容写入你的微软账号。</p>
+<p>Microsoft Corporation 及其服务提供商可能在你所在地区、美国等地存储和处理账号资料与待办数据。请先了解微软的数据处理方式，再决定是否授权。你可以在 Microsoft To Do 管理或删除任务，在微软账号中管理授权，或通过微软隐私声明中的联系方式向微软行使个人信息权利。</p>
+<a href="https://www.microsoft.com/zh-cn/privacy/privacystatement" rel="noreferrer">Microsoft 隐私声明</a></section>
+<section id="device"><h2>手机上保存的内容</h2>
+<p>为加快启动，应用在本机私有缓存目录保存最近同步的账号资料、头像、清单和待办。缓存随同步更新，可能被系统清理。用「安排时间」设置的时段只保存在本机。刷新凭据和临时授权信息使用鸿蒙安全存储。</p>
+<p>「设置 → 退出账号并清除本机时间安排」会清除本机登录凭据、待办和账号缓存、时间安排与相关提醒。退出不删除微软云端数据。外观、网络和单独配置的 AI 服务会保留，直到你修改、移除或清除应用数据。</p>
+</section>
+<section id="reminders"><h2>通知和日历</h2>
+<p>为在截止前 5 天、3 天、1 天提醒你，应用在本机记录清单和任务标识、标题、截止日与提示状态，并向系统提醒服务登记通知内容和时间。标题可能出现在通知中心或锁屏上。可以在系统设置中关闭通知或隐藏内容，不影响查看和编辑待办。</p>
+<p>只有主动选择「设置 → 截止提醒 → 日历代发」并授权，才会使用日历读写权限。应用在「Daylist 截止提醒」专用日历中查询、核对、创建、更新或删除包含标题、说明和提醒时间的日程。日历内容可能按你的系统设置同步。</p>
+<p>切回系统代理提醒后，应用会尝试清除自己写入的日程。请在完成清理后再收回日历权限。若权限已被撤回，可能需要手动删除残留日程。</p>
+</section>
+<section id="ai"><h2>可选的 AI 草稿</h2>
+<p>你可以不配置 AI，直接手动创建待办。服务地址、模型名和 API Key 使用本机安全存储。地址留空时使用杭州深度求索人工智能基础技术研究有限公司提供的 DeepSeek 开放平台。自定义地址时，接收方为你指定的服务，数据处理地点和保存期限取决于该服务。</p>
+<p>仅当你主动发送整理请求时，应用才将输入框原文、设备本地时间、模型名、整理指令和用于鉴权的 API Key 发给所选服务。不会随请求发送微软登录凭据或整份清单。提交前请删去敏感信息和未经允许的他人信息。服务商可能收费。</p>
+<p>AI 结果可能有误。生成草稿成功后，本次提交的原文会从输入框清除，核对后点击保存才会写入微软待办。「设置 → AI 草稿 → 移除 AI 配置」可删除本机配置。若要删除服务商已收到的数据，请按其隐私政策联系服务商。</p>
+<a href="https://cdn.deepseek.com/policies/zh-CN/deepseek-open-platform-privacy-policy.html" rel="noreferrer">DeepSeek 开放平台隐私政策</a></section>
+<section id="preferences"><h2>联网、代理与字体</h2>
+<p>应用使用网络权限与微软及可选的 AI 服务通信。「测试当前连接」会访问微软登录和待办服务。代理模式、地址和端口保存在本机，适用于应用内的令牌请求、资料和待办同步及 AI 请求。登录网页使用浏览器的网络设置。代理和服务商可能接触 IP 地址、请求时间与目标地址，请只使用可信服务。</p>
+<p>主题和字体偏好只保存在本机。在紫雾主题下，进入字体设置或恢复所选字体时，应用会通过系统接口查询可供使用的已安装字体及本机路径，加载所选字体。应用只保存选中的字体名称，不上传字体清单、路径或文件。</p>
+</section>
+<section id="rights"><h2>你的权利和联系方式</h2>
+<p>你可以在应用中查阅和更正待办，在微软服务中复制和删除云端信息。「设置 → 隐私政策 → 撤回同意」可停止后续同步并清理本机登录、缓存、时间安排、相关提醒与 AI 配置。撤回不影响此前已进行的处理，也不会注销你的微软账号。系统内清除应用数据可移除剩余本机偏好。</p>
+<p>如需查阅、复制、更正或删除个人信息，提出异议、投诉或反馈，请写信至 <a href="mailto:Lib8848@outlook.com">Lib8848@outlook.com</a>。请说明涉及的功能与希望处理的事项，切勿发送密码、验证码或密钥。我们会在必要范围内核实身份，在 15 个工作日内处理并答复。如有异议可回复邮件补充情况或向主管部门投诉。</p>
+</section>
+<section id="updates"><h2>未成年人和政策变更</h2>
+<p>未成年人请在监护人指导下使用。不满 14 周岁的用户请勿自行提交个人信息。监护人若发现未经同意的信息处理，可通过上述邮箱联系我们核实和删除。</p>
+<p>当处理目的、方式或信息种类等发生重要变化时，我们会在应用内展示新政策并重新征求同意。你可以随时在登录页或设置中查看本文。</p>
+</section></article>
+</main>
+<footer><a href="#top">回到顶部</a></footer>
+</body>
+</html>
